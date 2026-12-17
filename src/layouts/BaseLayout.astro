@@ -222,7 +222,12 @@ const adminUiPrefsScriptHref = isDevAdminPage
       <main id="content" class="content" tabindex="-1">
         <div class="content__inner">
           <slot />
-          <footer class="site-footer">© {yearRange} {footerCopyright}</footer>
+          <footer class="site-footer">
+            <span>© {yearRange} {footerCopyright}</span>
+            <span class="site-footer__icp">
+              <a href="https://beian.miit.gov.cn/" target="_blank" rel="noopener noreferrer">冀ICP备2024090694号-1</a>
+            </span>
+          </footer>
         </div>
       </main>
     </div>

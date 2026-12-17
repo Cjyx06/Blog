@@ -184,6 +184,22 @@
   margin-top: auto;
 }
 
+.site-footer__icp {
+  display: block;
+  margin-top: 4px;
+}
+
+.site-footer__icp a {
+  color: inherit;
+  text-decoration: none;
+}
+
+.site-footer__icp a:hover,
+.site-footer__icp a:focus-visible {
+  color: var(--text);
+  text-decoration: underline;
+}
+
 /* ===============================
    页面头部
 ================================ */
